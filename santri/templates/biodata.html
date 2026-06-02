@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Biodata{% endblock %}
+{% block content %}
+<section>
+  <h3>Biodata Saya</h3>
+  
+  <img src="{% static 'images/avatar.jpg' %}" width="150" style="border-radius:30%;">
+
+  <p><strong>Nama:</strong> Nizar Az Zaid</p>
+  <p><strong>Kelas:</strong> 10</p>
+  <p><strong>Hobi:</strong> Coding, futsal, nongkrong</p>
+  <p><strong>Cita-cita:</strong> Software Developer</p>
+
+</section>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Galeri{% endblock %}
+{% block content %}
+{% load static %}
+<h3>Galeri</h3>
+<main class="galeri-container">
+    <div class="card">
+    <img src="{% static 'images/foto di lab.jpg' %}" alt="Karya 1">
+      <p>Foto saat belajar di lab komputer</p>
+    </div>
+    <div class="card">
+      <img src="{% static 'images/logo.png' %}" alt="Logo HSI">
+      <p>Desain Logo HSI</p>
+    </div>
+  </main>
+  
+
+  <footer>
+    <p>&copy; 2025 HSI Boarding School Purworejo</p>
+  </footer>
+{% endblock %}
